@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b16">
+  <meta name="description" content="Transforme sua presença online com soluções para criar e gerenciar sites profissionais que valorizam a identidade do seu negócio.">
+  <title>Evoludigi Sites | Criação e gestão de sites</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Evoludigi Sites">
+  <meta property="og:title" content="Evoludigi Sites | Criação e gestão de sites">
+  <meta property="og:description" content="Transforme sua presença online com soluções para criar e gerenciar sites profissionais que valorizam a identidade do seu negócio.">
+  <meta property="og:image" content="https://evoludigi.site/og-evoludigi.jpg">
+  <meta property="og:image:secure_url" content="https://evoludigi.site/og-evoludigi.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="315">
+  <meta property="og:image:alt" content="Logomarca ED Evoludigi">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Evoludigi Sites | Criação e gestão de sites">
+  <meta name="twitter:description" content="Transforme sua presença online com soluções para criar e gerenciar sites profissionais que valorizam a identidade do seu negócio.">
+  <meta name="twitter:image" content="https://evoludigi.site/og-evoludigi.jpg">
+  <meta name="twitter:image:alt" content="Logomarca ED Evoludigi">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+    body {
+      background: #080b16;
+      color: #fff;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .aurora {
+      position: fixed; inset: 0; overflow: hidden; pointer-events: none;
+      background: #080b16; isolation: isolate;
+    }
+    .aurora::before, .aurora::after, .aurora span {
+      position: absolute; display: block; content: "";
+      width: 78vmax; height: 78vmax; border-radius: 50%;
+      mix-blend-mode: screen; pointer-events: none;
+      will-change: transform;
+    }
+    .aurora::before {
+      left: -30vmax; top: -35vmax;
+      background: radial-gradient(circle, #00eaff 0%, #0077ffb0 24%, transparent 68%);
+      animation: drift-a 9s ease-in-out infinite alternate;
+    }
+    .aurora::after {
+      right: -35vmax; bottom: -30vmax;
+      background: radial-gradient(circle, #ff00cf 0%, #7800ffb0 24%, transparent 68%);
+      animation: drift-b 11s ease-in-out infinite alternate;
+    }
+    .aurora span {
+      left: 12%; top: 15%;
+      background: radial-gradient(circle, #00ff8cdb 0%, #00d7b580 24%, transparent 65%);
+      animation: drift-c 13s ease-in-out infinite alternate;
+    }
+    @keyframes drift-a {
+      0% { transform: translate3d(0,0,0) scale(.9); }
+      50% { transform: translate3d(55vw,35vh,0) scale(1.1); }
+      100% { transform: translate3d(22vw,72vh,0) scale(.85); }
+    }
+    @keyframes drift-b {
+      0% { transform: translate3d(0,0,0) scale(1); }
+      50% { transform: translate3d(-58vw,-22vh,0) scale(.9); }
+      100% { transform: translate3d(-22vw,-75vh,0) scale(1.15); }
+    }
+    @keyframes drift-c {
+      0% { transform: translate3d(-32vw,32vh,0) scale(.75); }
+      50% { transform: translate3d(28vw,-38vh,0) scale(1.05); }
+      100% { transform: translate3d(46vw,38vh,0) scale(.85); }
+    }
+    .veil {
+      position: fixed; inset: 0; pointer-events: none;
+      background: radial-gradient(ellipse at center, #0508158c 0%, #05081533 65%, transparent 100%);
+    }
+    main {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      padding: 1.5rem;
+      padding-top: max(1.5rem, env(safe-area-inset-top));
+      padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+      padding-left: max(1.5rem, env(safe-area-inset-left));
+      padding-right: max(1.5rem, env(safe-area-inset-right));
+      text-align: center;
+      isolation: isolate;
+    }
+    .notice { max-width: 100%; overflow-wrap: anywhere; }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 7.5vw, 8rem);
+      font-weight: 750;
+      line-height: 1.05;
+      letter-spacing: -.065em;
+      text-shadow: 0 0 38px #ffffff35, 0 4px 30px #05081580;
+    }
+    p {
+      margin: clamp(.75rem, 3vh, 1.5rem) 0 0;
+      padding-left: .36em;
+      font-size: clamp(.8rem, 2.5vw, 1.15rem);
+      font-weight: 500;
+      letter-spacing: .36em;
+      text-transform: uppercase;
+      color: #fff;
+      text-shadow: 0 2px 12px #050815;
+    }
+    @media (max-width: 320px) {
+      h1 { font-size: clamp(1.4rem, 7.5vw, 2.6rem); }
+    }
+    @media (max-height: 300px) {
+      h1 { font-size: clamp(1.5rem, 12vh, 3.5rem); }
+      p { margin-top: .5rem; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .aurora::before, .aurora::after, .aurora span { animation: none; will-change: auto; }
+    }
+  </style>
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><span></span></div>
+  <div class="veil" aria-hidden="true"></div>
+  <main>
+    <div class="notice">
+      <h1>Evoludigi Sites</h1>
+      <p>Em breve</p>
+    </div>
+  </main>
+</body>
+</html>
